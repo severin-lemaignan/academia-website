@@ -1,5 +1,26 @@
 [
     {
+        "id": "pallonetto2026sosi",
+        "pdf": "publis/pallonetto2026sosi.pdf",
+        "type": "conference",
+        "title": "The SOSI Toolkit: Ontology, Synthetic Dataset, and Benchmark for Social Situation Understanding in Robotics",
+        "venue": "IROS",
+        "year": 2026,
+        "keywords": [
+            "Social cognition",
+            "Machine learning"
+        ],
+        "authors": [
+            "Pallonetto, L.",
+            "Ferrini, L.",
+            "Morlando, V.",
+            "Rossi, S.",
+            "Lemaignan, S."
+        ],
+        "bibtex": "@inproceedings{pallonetto2026sosi,\\nauthor = {Pallonetto, Luca and Ferrini, Lorenzo and Morlando, Viviana and Rossi, Silvia and Lemaignan, Séverin},\\ntitle = {The SOSI Toolkit: Ontology, Synthetic Dataset, and Benchmark for Social Situation Understanding in Robotics},\\nbooktitle = {Proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems},\\nyear = {2026}}",
+        "summary": "This paper introduces SOSI (SOcial Situation Interpretation), a neuro-symbolic toolkit for social situation understanding in robotics. Robots operating in human environments must interpret not only physical layouts but also social situations: whether to approach, wait, interrupt, or reroute depends on scene-level social context that is often ambiguous in raw perception. SOSI is structured around three coordinated pillars. First, a formal OWL ontology defines social situations in machine-readable and compositional terms, organized around Burke's dramatistic pentad (Act, Scene, Agent, Agency, Purpose) and covering descriptors such as emotional valence, cardinality, situation formality, interaction type, and engagement level. Second, an ontology-driven synthetic dataset of 19,200 rendered images provides explicit labels and controlled variation along three ontology dimensions (cardinality, affective valence, and situational formality), with full semantic traceability from ontology parameters to visual cues. Third, a benchmark protocol measures class separability, retrieval performance, and synthetic-to-real transfer on robot-acquired observations, using a CLIP-based contrastive model as an initial baseline. Experiments show stable convergence on synthetic data and improved retrieval performance on real robot observations compared to the base CLIP model, providing reusable infrastructure for rigorous and explainable social situation modeling in robotics."
+    },
+    {
         "pdf": "publis/lemaignan2026responsible.pdf",
         "id": "lemaignan2026responsible",
         "type": "conference",
