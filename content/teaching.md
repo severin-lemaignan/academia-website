@@ -11,12 +11,13 @@ content_style = "style1"
 
 ## Current and Past Students
 
+- **Nevo Heimann Saadon** (PhD student, main supervisor): *Social cognition in non-anthropomorphic robots* (2026-)
 - **Luca Pallonetto** (PhD student, supervisor): *Deep Representations for Social Cognition* (2025-)
-- **Ferran Gebelli** (PhD student, co-supervisor): *Robots explainability* (2023-)
+- **Ferran Gebelli** (PhD student, co-supervisor): *Robots explainability* (2023-2026)
 - **[Lorenzo Ferrini](http://lorenzoferrinicodes.github.io/)** (PhD student, supervisor): *Socio-physical 3D Representations for Social Robots* **[[1]](/publications/#ferrini2022kinematically)[[2]](/publications/#lemaignan2023opensource)[[3]](/publications/#ferrini2023unifying)[[4]](/publications/#ros2023ros4hri)[[5]](/publications/#lemaignan2024probabilistic)[[6]](/publications/#ferrini2025vdb)[[7]](/publications/#ferrini2025percepts)** (2021-)
 - **Luca Lach** (PhD student, supervisor): *Reinforcement Learning for Robot Manipulation* **[[1]](/publications/#lach2022bioinspired)[[2]](/publications/#lach2023placing)** (2021-2023)
-- **Youssef Mohamed** (PhD student, co-supervisor): *Group Dynamics* **[[1]](/publications/#mohamed2021predicting)[[2]](/publications/#mohamed2021ros4hri)** (2021-)
-- **Nicola Webb** (PhD student, director of studies): *Deep Learning for Social Situation Assessment* **[[1]](/publications/#sallami2020unexpected)[[2]](/publications/#webb2021framing)[[3]](/publications/#webb2022measuring)** (2019-)
+- **Youssef Mohamed** (PhD student, co-supervisor): *Group Dynamics* **[[1]](/publications/#mohamed2021predicting)[[2]](/publications/#mohamed2021ros4hri)** (2021-2024)
+- **Nicola Webb** (PhD student, director of studies): *Deep Learning for Social Situation Assessment* **[[1]](/publications/#sallami2020unexpected)[[2]](/publications/#webb2021framing)[[3]](/publications/#webb2022measuring)** (2019-2023)
 - **[Katie Winkle](https://kwinkle.github.io/)** (PhD student, co-supervisor): *Effective Persuasion Strategies for HRI* **[[1]](/publications/#winkle2019effective)[[2]](/publications/#winkle2020couch)[[3]](/publications/#sallami2020unexpected)[[4]](/publications/#winkle2020insitu)** (2016-2020)
 - **Madeleine Bartlett** (PhD student, co-supervisor): *Reading human internal state for HRI* **[[1]](/publications/#senft2018robots)[[2]](/publications/#bartlett2018what)[[3]](/publications/#bartlett2019what)[[4]](/publications/#senft2019teaching)** (2017-)
 - **Christopher Wallbridge** (PhD student, co-supervisor): *Spatial Representations for HRI* **[[1]](/publications/#wallbridge2017qualitative)[[2]](/publications/#lemaignan2018underworlds)[[3]](/publications/#wallbridge2018using)[[4]](/publications/#wallbridge2019towards)[[5]](/publications/#wallbridge2019generating)** (2016-2020)
