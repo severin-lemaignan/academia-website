@@ -857,6 +857,24 @@
         }
     },
     {
+        "id": "newbutt2022designing",
+        "pdf": "publis/newbutt2022designing.pdf",
+        "type": "journal",
+        "title": "Co-designing a social robot in a special educational needs school",
+        "authors": [
+            "Newbutt, N.",
+            "Rice, L.",
+            "Lemaignan, S.",
+            "Daly, J.",
+            "Charisi, V.",
+            "Conley, I."
+        ],
+        "venue": "Interaction Studies. Social Behaviour and Communication in Biological and Artificial Systems",
+        "year": 2022,
+        "doi": "10.1075/is.21031.new",
+        "bibtex": "@article{newbutt2022designing, title={Co-designing a social robot in a special educational needs school: Listening to the ambitions of autistic children and their teachers}, volume={23}, ISSN={1572-0381}, url={http://dx.doi.org/10.1075/is.21031.new}, DOI={10.1075/is.21031.new}, number={2}, journal={Interaction Studies}, publisher={John Benjamins Publishing Company}, author={Newbutt, Nigel and Rice, Louis and Lemaignan, Séverin and Daly, Joe and Charisi, Vicky and Conley, Iian}, year={2022}, month=Dec, pages={204–242} }"
+    },
+    {
         "id": "lemaignan2022social",
         "pdf": "publis/lemaignan2022social.pdf",
         "type": "journal",
