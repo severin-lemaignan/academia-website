@@ -6,6 +6,7 @@
         "title": "The SOSI Toolkit: Ontology, Synthetic Dataset, and Benchmark for Social Situation Understanding in Robotics",
         "venue": "IROS",
         "year": 2026,
+        "doi": "10.1109/IROS61738.2026.11777605",
         "keywords": [
             "Social cognition",
             "Machine learning"
