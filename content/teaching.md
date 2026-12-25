@@ -13,7 +13,7 @@ content_style = "style1"
 
 - **Nevo Heimann Saadon** (PhD student, main supervisor): *Social cognition in non-anthropomorphic robots* (2026-)
 - **Luca Pallonetto** (PhD student, supervisor): *Deep Representations for Social Cognition* (2025-)
-- **Ferran Gebelli** (PhD student, co-supervisor): *Robots explainability* (2023-2026)
+- **Ferran Gebellí** (PhD student, co-supervisor): *User-centred Explainable Human-Robot Interaction* **[[1]](/publications/#gebelli2024codesigning)[[2]](/publications/#gebelli2025personalised)[[3]](/publications/#gebelli2025dynamics)[[4]](/publications/#gebelli2025personalised2)** (2023-2026, *summa cum laude*)
 - **[Lorenzo Ferrini](http://lorenzoferrinicodes.github.io/)** (PhD student, supervisor): *Socio-physical 3D Representations for Social Robots* **[[1]](/publications/#ferrini2022kinematically)[[2]](/publications/#lemaignan2023opensource)[[3]](/publications/#ferrini2023unifying)[[4]](/publications/#ros2023ros4hri)[[5]](/publications/#lemaignan2024probabilistic)[[6]](/publications/#ferrini2025vdb)[[7]](/publications/#ferrini2025percepts)** (2021-)
 - **Luca Lach** (PhD student, supervisor): *Reinforcement Learning for Robot Manipulation* **[[1]](/publications/#lach2022bioinspired)[[2]](/publications/#lach2023placing)** (2021-2023)
 - **Youssef Mohamed** (PhD student, co-supervisor): *Group Dynamics* **[[1]](/publications/#mohamed2021predicting)[[2]](/publications/#mohamed2021ros4hri)** (2021-2024)
